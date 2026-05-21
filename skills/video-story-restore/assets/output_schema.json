@@ -1,0 +1,75 @@
+{
+  "characters": [
+    {
+      "id": "char_001",
+      "name": "角色名或占位名",
+      "description": "外观、身份、关系等可确认信息",
+      "confidence": 0.0,
+      "evidence": ["1-1"]
+    }
+  ],
+  "costumes": [
+    {
+      "id": "costume_001",
+      "character_id": "char_001",
+      "description": "服装颜色、款式、材质、配饰",
+      "confidence": 0.0,
+      "evidence": ["1-1"]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "1-1",
+      "start": 0.0,
+      "end": 8.0,
+      "location": "场景地点",
+      "visual_summary": "画面设定摘要",
+      "confidence": 0.0,
+      "frames": ["frame_0001.jpg"]
+    }
+  ],
+  "props": [
+    {
+      "id": "prop_001",
+      "name": "道具名",
+      "description": "道具外观和剧情作用",
+      "confidence": 0.0,
+      "evidence": ["1-1"]
+    }
+  ],
+  "voices": [
+    {
+      "id": "voice_001",
+      "character_id": "char_001",
+      "description": "音色、语速、情绪、口音",
+      "confidence": 0.0,
+      "evidence": ["audio.wav"]
+    }
+  ],
+  "sfx": [
+    {
+      "id": "sfx_001",
+      "name": "音效名",
+      "time_range": [0.0, 1.0],
+      "description": "音效描述",
+      "confidence": 0.0
+    }
+  ],
+  "bgm": [
+    {
+      "id": "bgm_001",
+      "description": "BGM 情绪、曲风、节奏",
+      "time_range": [0.0, 8.0],
+      "confidence": 0.0
+    }
+  ],
+  "script_sections": [
+    {
+      "id": "1-1",
+      "lines": ["全景-画面描述。", "角色A：台词。", "音效：声音。"]
+    }
+  ],
+  "pending_review": ["需要人工确认的内容"],
+  "summary": "拆解摘要"
+}
+

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "video-story-restore"
+version = "0.1.0"
+description = "中文视频拆解、设定还原与短剧剧本还原 CLI"
+readme = "docs/剧本示例.md"
+requires-python = ">=3.9"
+dependencies = [
+  "typer>=0.9",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=7",
+]
+
+[project.scripts]
+video-story-restore = "video_story_restore.cli:app"
+
+[tool.setuptools]
+package-dir = { "video_story_restore" = "cli/video_story_restore" }
+packages = ["video_story_restore"]
